@@ -15,17 +15,17 @@
     "riskometer": "Very High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
-      "Rajat Chandak",
-      "Sakshat Goel",
+      "Aatur Shah",
       "Gaurav Jain",
       "Sharmila D’mello",
-      "Aatur Shah"
+      "Rajat Chandak",
+      "Sakshat Goel"
     ],
     "aum": "₹9124 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-smallcap-fund-direct-plan-growth-3588",
-    "content_hash": "16947be94e53a45d6058ada3528bd39e",
-    "last_scraped": "2026-12-05T13:35:57.618556+00:00"
+    "content_hash": "300c2585aa1c5fc1a34ebd2ca511b9cf",
+    "last_scraped": "2026-12-06T13:48:18.865489+00:00"
   },
   {
     "fund_id": "icici-pru-large-midcap-direct-growth",
@@ -43,15 +43,15 @@
     "riskometer": "Very High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
-      "Lalit Kumar",
+      "Gaurav Jain",
       "Sharmila D’mello",
-      "Gaurav Jain"
+      "Lalit Kumar"
     ],
     "aum": "₹30603 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-large-mid-cap-fund-direct-plan-growth-2878",
-    "content_hash": "4e3442cbf74c8a171ddbdb6606df3377",
-    "last_scraped": "2026-12-05T13:36:00.742824+00:00"
+    "content_hash": "d8b8575da042cfee3554f0bdad8c9262",
+    "last_scraped": "2026-12-06T13:48:22.261168+00:00"
   },
   {
     "fund_id": "icici-pru-flexicap-direct-growth",
@@ -75,8 +75,8 @@
     "aum": "₹25382 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-flexicap-fund-direct-growth-1006609",
-    "content_hash": "c2169994a9b066574136278b9562be6e",
-    "last_scraped": "2026-12-05T13:36:03.457102+00:00"
+    "content_hash": "aed4765fa32d1e7b52d56a79831a256f",
+    "last_scraped": "2026-12-06T13:48:26.889691+00:00"
   },
   {
     "fund_id": "icici-pru-focused-equity-direct-growth",
@@ -94,14 +94,14 @@
     "riskometer": "Very High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
-      "Vaibhav Dusad",
-      "Sharmila D’mello"
+      "Sharmila D’mello",
+      "Vaibhav Dusad"
     ],
     "aum": "₹17248 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-focused-equity-fund-direct-plan-growth-2797",
-    "content_hash": "24e8673c9ac63d42c79db31b65102fd4",
-    "last_scraped": "2026-12-05T13:36:06.755190+00:00"
+    "content_hash": "0bc56e47f140c15f5ee6a2de62758496",
+    "last_scraped": "2026-12-06T13:48:30.179690+00:00"
   },
   {
     "fund_id": "icici-pru-midcap-direct-growth",
@@ -119,14 +119,14 @@
     "riskometer": "Very High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
-      "Sharmila D’mello",
-      "Lalit Kumar"
+      "Lalit Kumar",
+      "Sharmila D’mello"
     ],
     "aum": "₹7695 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-midcap-fund-direct-plan-growth-3190",
-    "content_hash": "dca4dabc8e68aae6d7b3ccad36701690",
-    "last_scraped": "2026-12-05T13:36:09.750742+00:00"
+    "content_hash": "c6d2e3c113fdd360a24609ac7050234c",
+    "last_scraped": "2026-12-06T13:48:33.271532+00:00"
   },
   {
     "fund_id": "icici-pru-multicap-direct-growth",
@@ -144,14 +144,14 @@
     "riskometer": "Very High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
-      "Lalit Kumar",
-      "Sharmila D’mello"
+      "Sharmila D’mello",
+      "Lalit Kumar"
     ],
     "aum": "₹17967 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-multicap-fund-direct-plan-growth-3194",
-    "content_hash": "07ae56e9af6332f9f46489d4e4da2f9b",
-    "last_scraped": "2026-12-05T13:36:13.118104+00:00"
+    "content_hash": "ef4797d365ff6387f2ad963b92ca218f",
+    "last_scraped": "2026-12-06T13:48:38.263763+00:00"
   },
   {
     "fund_id": "icici-pru-largecap-direct-growth",
@@ -176,8 +176,8 @@
     "aum": "₹76895 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-large-cap-fund-direct-plan-growth-2995",
-    "content_hash": "149614c78b36f6925deca8230548ad76",
-    "last_scraped": "2026-12-05T13:36:16.417326+00:00"
+    "content_hash": "9a50b1bae946c344bbb067b6b1acbba0",
+    "last_scraped": "2026-12-06T13:48:41.628473+00:00"
   },
   {
     "fund_id": "icici-pru-elss-direct-growth",
@@ -195,15 +195,15 @@
     "riskometer": "Very High Risk",
     "lock_in": "3 Years",
     "fund_managers": [
-      "Mittul Kalawadia",
+      "Priyanka Khandelwal",
       "Sharmila D’mello",
-      "Priyanka Khandelwal"
+      "Mittul Kalawadia"
     ],
     "aum": "₹13241 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-plan-growth-2693",
-    "content_hash": "b47bc02d787ad642a1a7924fe611dcbd",
-    "last_scraped": "2026-12-05T13:36:19.923243+00:00"
+    "content_hash": "4a8cf1b48ecc07b516934f6596512b61",
+    "last_scraped": "2026-12-06T13:48:44.386193+00:00"
   },
   {
     "fund_id": "icici-pru-equity-savings-direct-growth",
@@ -222,18 +222,18 @@
     "lock_in": "No Lock-in",
     "fund_managers": [
       "Sharmila D’mello",
-      "Ritesh Lunawat",
-      "Ajaykumar Solanki",
-      "Dharmesh Kakkad",
       "Sri Sharma",
+      "Archana Nair",
+      "Dharmesh Kakkad",
+      "Ajaykumar Solanki",
       "Manish Banthia",
-      "Archana Nair"
+      "Ritesh Lunawat"
     ],
     "aum": "₹14226 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-equity-savings-fund-direct-growth-4572",
-    "content_hash": "441d891d45bde4ff5a61a10b925b3068",
-    "last_scraped": "2026-12-05T13:36:23.254908+00:00"
+    "content_hash": "79547374d3e8bf7f9a1bcd9f3911e9d2",
+    "last_scraped": "2026-12-06T13:48:47.686671+00:00"
   },
   {
     "fund_id": "icici-pru-equity-debt-direct-growth",
@@ -251,18 +251,18 @@
     "riskometer": "Very High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
-      "Manish Banthia",
-      "Sharmila D’mello",
       "Sankaran Naren",
       "Akhil Kakkar",
       "Mittul Kalawadia",
-      "Nitya Mishra"
+      "Nitya Mishra",
+      "Manish Banthia",
+      "Sharmila D’mello"
     ],
     "aum": "₹50087 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-equity-debt-fund-direct-plan-growth-4108",
-    "content_hash": "3234f44d29de09b39fd64581fd41b99a",
-    "last_scraped": "2026-12-05T13:36:26.222966+00:00"
+    "content_hash": "000c1a2fd260aa0d2fd4b8783a6ce9b5",
+    "last_scraped": "2026-12-06T13:48:50.282723+00:00"
   },
   {
     "fund_id": "icici-pru-regular-savings-direct-growth",
@@ -280,16 +280,16 @@
     "riskometer": "High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
-      "Manish Banthia",
       "Sharmila D’mello",
+      "Manish Banthia",
       "Akhil Kakkar",
       "Roshan Chutkey"
     ],
     "aum": "₹3223 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-regular-savings-fund-direct-plan-growth-4394",
-    "content_hash": "689a7e6e242944e7121d0f97adbe602b",
-    "last_scraped": "2026-12-05T13:36:29.705052+00:00"
+    "content_hash": "e5b8d4d9544431fface2f503be66443f",
+    "last_scraped": "2026-12-06T13:48:53.787974+00:00"
   },
   {
     "fund_id": "icici-pru-multi-asset-direct-growth",
@@ -297,8 +297,8 @@
     "fund_category": "Multi Asset Fund",
     "fund_group": "Hybrid Funds",
     "fund_plan": "Direct Plan Growth",
-    "nav": "₹899.77",
-    "nav_date": "03 Dec 2026",
+    "nav": "₹898.16",
+    "nav_date": "04 Dec 2026",
     "expense_ratio": "0.85%",
     "exit_load": "1.0%",
     "min_sip": "₹100",
@@ -307,19 +307,19 @@
     "riskometer": "Very High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
+      "Akhil Kakkar",
       "Antariksha Banerjee",
-      "Sankaran Naren",
       "Manish Banthia",
-      "Masoomi Jhurmarvala",
       "Sharmila D’mello",
+      "Sankaran Naren",
       "Gaurav Chikane",
-      "Akhil Kakkar"
+      "Masoomi Jhurmarvala"
     ],
     "aum": "₹82433 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-multi-asset-fund-direct-plan-growth-4646",
-    "content_hash": "f2888037a8b3f1707ae1ad6abcb44ba0",
-    "last_scraped": "2026-12-05T13:36:32.392993+00:00"
+    "content_hash": "88bb85e6e449779f47a82b111e9a98e4",
+    "last_scraped": "2026-12-06T13:48:57.419145+00:00"
   },
   {
     "fund_id": "icici-pru-nifty50-index-direct-growth",
@@ -338,15 +338,15 @@
     "lock_in": "No Lock-in",
     "fund_managers": [
       "Nishit Patel",
-      "Venus Ahuja",
+      "Ajaykumar Solanki",
       "Ashwini Shinde",
-      "Ajaykumar Solanki"
+      "Venus Ahuja"
     ],
     "aum": "₹16710 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-nifty-50-index-plan-direct-growth-5536",
-    "content_hash": "b663ee07252b373e7bf293da9740f6f8",
-    "last_scraped": "2026-12-05T13:36:35.058110+00:00"
+    "content_hash": "c89c518de2c9205d0068080444c057f7",
+    "last_scraped": "2026-12-06T13:49:01.680907+00:00"
   },
   {
     "fund_id": "icici-pru-gold-etf-fof-direct-growth",
@@ -364,16 +364,16 @@
     "riskometer": "High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
-      "Venus Ahuja",
       "Nishit Patel",
-      "Manish Banthia",
-      "Ashwini Shinde"
+      "Ashwini Shinde",
+      "Venus Ahuja",
+      "Manish Banthia"
     ],
     "aum": "₹6775 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-gold-etf-fof-direct-plan-growth-5382",
-    "content_hash": "86d63de245aae29c5a9845660822c1bb",
-    "last_scraped": "2026-12-05T13:36:39.414408+00:00"
+    "content_hash": "07f12faafa56b711dfc9488596de2d1b",
+    "last_scraped": "2026-12-06T13:49:04.817598+00:00"
   },
   {
     "fund_id": "icici-pru-silver-etf-fof-direct-growth",
@@ -391,15 +391,15 @@
     "riskometer": "Very High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
+      "Nishit Patel",
       "Ashwini Shinde",
-      "Manish Banthia",
       "Venus Ahuja",
-      "Nishit Patel"
+      "Manish Banthia"
     ],
     "aum": "₹5184 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-silver-etf-fof-direct-growth-1040428",
-    "content_hash": "f7c9a0dc82df886b2d5f590a314cc75b",
-    "last_scraped": "2026-12-05T13:36:42.318594+00:00"
+    "content_hash": "fd1c9b73908ff4c3bc241fcc1004b741",
+    "last_scraped": "2026-12-06T13:49:08.474616+00:00"
   }
 ]
