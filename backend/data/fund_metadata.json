@@ -15,17 +15,17 @@
     "riskometer": "Very High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
-      "Gaurav Jain",
-      "Sharmila D’mello",
-      "Aatur Shah",
+      "Rajat Chandak",
       "Sakshat Goel",
-      "Rajat Chandak"
+      "Aatur Shah",
+      "Gaurav Jain",
+      "Sharmila D’mello"
     ],
     "aum": "₹9741 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-smallcap-fund-direct-plan-growth-3588",
-    "content_hash": "ea51f724c4064f4a9524648b427ba8a3",
-    "last_scraped": "2026-12-13T19:20:35.572595+00:00"
+    "content_hash": "51bff66d9199e1457f76d14f4ba2d8fd",
+    "last_scraped": "2026-12-14T21:21:26.367824+00:00"
   },
   {
     "fund_id": "icici-pru-large-midcap-direct-growth",
@@ -43,15 +43,15 @@
     "riskometer": "Very High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
+      "Sharmila D’mello",
       "Lalit Kumar",
-      "Gaurav Jain",
-      "Sharmila D’mello"
+      "Gaurav Jain"
     ],
     "aum": "₹33114 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-large-mid-cap-fund-direct-plan-growth-2878",
-    "content_hash": "7a7bb39d7f5c97af37d5a4c1225f423a",
-    "last_scraped": "2026-12-13T19:20:38.752213+00:00"
+    "content_hash": "8832a11dec5c3143c84e0ab3bb82c04b",
+    "last_scraped": "2026-12-14T21:21:29.396694+00:00"
   },
   {
     "fund_id": "icici-pru-flexicap-direct-growth",
@@ -75,8 +75,8 @@
     "aum": "₹28614 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-flexicap-fund-direct-growth-1006609",
-    "content_hash": "3cc6a43a32122d2a90d1d9bdcf283dad",
-    "last_scraped": "2026-12-13T19:20:41.426962+00:00"
+    "content_hash": "725d9dbaa41f8eba7327082ec4428246",
+    "last_scraped": "2026-12-14T21:21:32.776041+00:00"
   },
   {
     "fund_id": "icici-pru-focused-equity-direct-growth",
@@ -100,8 +100,8 @@
     "aum": "₹19426 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-focused-equity-fund-direct-plan-growth-2797",
-    "content_hash": "78cdb05ced0a8f9269ddf06fa4c7d77b",
-    "last_scraped": "2026-12-13T19:20:45.743981+00:00"
+    "content_hash": "7f7a74f876e8a7cb90bdc5eddc7bcd5b",
+    "last_scraped": "2026-12-14T21:21:35.828103+00:00"
   },
   {
     "fund_id": "icici-pru-midcap-direct-growth",
@@ -125,8 +125,8 @@
     "aum": "₹8453 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-midcap-fund-direct-plan-growth-3190",
-    "content_hash": "4f2f2740c607f1a3b8bf5c9847ba2dd4",
-    "last_scraped": "2026-12-13T19:20:50.302660+00:00"
+    "content_hash": "5a036be79a6f0346c8be17f4824db702",
+    "last_scraped": "2026-12-14T21:21:38.638821+00:00"
   },
   {
     "fund_id": "icici-pru-multicap-direct-growth",
@@ -144,14 +144,14 @@
     "riskometer": "Very High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
-      "Lalit Kumar",
-      "Sharmila D’mello"
+      "Sharmila D’mello",
+      "Lalit Kumar"
     ],
     "aum": "₹19469 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-multicap-fund-direct-plan-growth-3194",
-    "content_hash": "b18fb7b8e65ce1c38fbe4f791f634057",
-    "last_scraped": "2026-12-13T19:20:52.967538+00:00"
+    "content_hash": "57a002965ba5dcc51398532c2b1dc364",
+    "last_scraped": "2026-12-14T21:21:41.193595+00:00"
   },
   {
     "fund_id": "icici-pru-largecap-direct-growth",
@@ -169,15 +169,15 @@
     "riskometer": "Very High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
+      "Sankaran Naren",
       "Vaibhav Dusad",
-      "Sharmila D’mello",
-      "Sankaran Naren"
+      "Sharmila D’mello"
     ],
     "aum": "₹83738 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-large-cap-fund-direct-plan-growth-2995",
-    "content_hash": "d7935bd31531d324bf9559568fa3823d",
-    "last_scraped": "2026-12-13T19:20:55.915023+00:00"
+    "content_hash": "e1982a7720582c2e562ae930f1647c9b",
+    "last_scraped": "2026-12-14T21:21:44.349327+00:00"
   },
   {
     "fund_id": "icici-pru-elss-direct-growth",
@@ -196,14 +196,14 @@
     "lock_in": "3 Years",
     "fund_managers": [
       "Mittul Kalawadia",
-      "Priyanka Khandelwal",
-      "Sharmila D’mello"
+      "Sharmila D’mello",
+      "Priyanka Khandelwal"
     ],
     "aum": "₹14853 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-elss-tax-saver-fund-direct-plan-growth-2693",
-    "content_hash": "f424eba18f384863766670efe76a6a78",
-    "last_scraped": "2026-12-13T19:20:59.118484+00:00"
+    "content_hash": "400981efb4237c3d3e64a4af5adf5ab2",
+    "last_scraped": "2026-12-14T21:21:49.059677+00:00"
   },
   {
     "fund_id": "icici-pru-equity-savings-direct-growth",
@@ -224,16 +224,16 @@
       "Sharmila D’mello",
       "Sri Sharma",
       "Ritesh Lunawat",
-      "Manish Banthia",
-      "Archana Nair",
       "Dharmesh Kakkad",
-      "Ajaykumar Solanki"
+      "Ajaykumar Solanki",
+      "Archana Nair",
+      "Manish Banthia"
     ],
     "aum": "₹14364 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-equity-savings-fund-direct-growth-4572",
-    "content_hash": "5adcdff2564512909105a1a3af973771",
-    "last_scraped": "2026-12-13T19:21:06.742901+00:00"
+    "content_hash": "625af5dbb7480c01f6fb48c5d9561c92",
+    "last_scraped": "2026-12-14T21:21:51.716162+00:00"
   },
   {
     "fund_id": "icici-pru-equity-debt-direct-growth",
@@ -252,17 +252,17 @@
     "lock_in": "No Lock-in",
     "fund_managers": [
       "Sankaran Naren",
+      "Akhil Kakkar",
       "Manish Banthia",
       "Sharmila D’mello",
-      "Akhil Kakkar",
-      "Mittul Kalawadia",
-      "Nitya Mishra"
+      "Nitya Mishra",
+      "Mittul Kalawadia"
     ],
     "aum": "₹54557 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-equity-debt-fund-direct-plan-growth-4108",
-    "content_hash": "5520725af8beaed26aa56f3c211be209",
-    "last_scraped": "2026-12-13T19:21:09.583002+00:00"
+    "content_hash": "55d13e86864faa67479419764ca710f5",
+    "last_scraped": "2026-12-14T21:21:55.114678+00:00"
   },
   {
     "fund_id": "icici-pru-regular-savings-direct-growth",
@@ -281,15 +281,15 @@
     "lock_in": "No Lock-in",
     "fund_managers": [
       "Manish Banthia",
-      "Sharmila D’mello",
       "Roshan Chutkey",
+      "Sharmila D’mello",
       "Akhil Kakkar"
     ],
     "aum": "₹3310 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-regular-savings-fund-direct-plan-growth-4394",
-    "content_hash": "f1c5bac3fc0f2d53b471840da73db8df",
-    "last_scraped": "2026-12-13T19:21:13.077394+00:00"
+    "content_hash": "282599072b8cf204973a56016f96fdec",
+    "last_scraped": "2026-12-14T21:21:58.246996+00:00"
   },
   {
     "fund_id": "icici-pru-multi-asset-direct-growth",
@@ -307,19 +307,19 @@
     "riskometer": "Very High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
+      "Akhil Kakkar",
+      "Sankaran Naren",
       "Antariksha Banerjee",
       "Manish Banthia",
-      "Masoomi Jhurmarvala",
-      "Sharmila D’mello",
-      "Sankaran Naren",
       "Gaurav Chikane",
-      "Akhil Kakkar"
+      "Sharmila D’mello",
+      "Masoomi Jhurmarvala"
     ],
     "aum": "₹87208 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-multi-asset-fund-direct-plan-growth-4646",
-    "content_hash": "e181832501aec41b6d9eac0244a81eec",
-    "last_scraped": "2026-12-13T19:21:17.251443+00:00"
+    "content_hash": "b87772b98bc5e86522f693c45662bcbf",
+    "last_scraped": "2026-12-14T21:22:01.802994+00:00"
   },
   {
     "fund_id": "icici-pru-nifty50-index-direct-growth",
@@ -337,16 +337,16 @@
     "riskometer": "Very High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
-      "Ajaykumar Solanki",
-      "Venus Ahuja",
+      "Nishit Patel",
       "Ashwini Shinde",
-      "Nishit Patel"
+      "Venus Ahuja",
+      "Ajaykumar Solanki"
     ],
     "aum": "₹18878 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-nifty-50-index-plan-direct-growth-5536",
-    "content_hash": "d5aed1fcc704717c75c2935f8ec9653b",
-    "last_scraped": "2026-12-13T19:21:20.219733+00:00"
+    "content_hash": "f5d04570ed21c94b6e3c66c77ae8236d",
+    "last_scraped": "2026-12-14T21:22:04.450273+00:00"
   },
   {
     "fund_id": "icici-pru-gold-etf-fof-direct-growth",
@@ -361,19 +361,19 @@
     "min_sip": "--",
     "min_lumpsum": "--",
     "benchmark_index": "Domestic Price of Gold",
-    "riskometer": "High Risk",
+    "riskometer": "Very High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
+      "Venus Ahuja",
       "Nishit Patel",
       "Ashwini Shinde",
-      "Venus Ahuja",
       "Manish Banthia"
     ],
     "aum": "₹5958 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-gold-etf-fof-direct-plan-growth-5382",
-    "content_hash": "1ecd54443494a19db2abcfca5a283b6b",
-    "last_scraped": "2026-12-13T19:21:27.744692+00:00"
+    "content_hash": "d13c5c1622ac19aa8c72b81d4884deb8",
+    "last_scraped": "2026-12-14T21:22:07.885511+00:00"
   },
   {
     "fund_id": "icici-pru-silver-etf-fof-direct-growth",
@@ -391,15 +391,15 @@
     "riskometer": "Very High Risk",
     "lock_in": "No Lock-in",
     "fund_managers": [
-      "Venus Ahuja",
       "Ashwini Shinde",
       "Manish Banthia",
-      "Nishit Patel"
+      "Nishit Patel",
+      "Venus Ahuja"
     ],
     "aum": "₹4403 Cr",
     "fund_house": "ICICI Mutual Fund",
     "source_url": "https://www.indmoney.com/mutual-funds/icici-prudential-silver-etf-fof-direct-growth-1040428",
-    "content_hash": "489fe5f2c9af7942b71f2cddff4a0a7f",
-    "last_scraped": "2026-12-13T19:21:32.394136+00:00"
+    "content_hash": "391a823a7ee9d10cfc627cc7371bcd84",
+    "last_scraped": "2026-12-14T21:22:11.096705+00:00"
   }
 ]
